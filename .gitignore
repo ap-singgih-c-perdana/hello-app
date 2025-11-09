@@ -1,0 +1,117 @@
+### Java / Maven ###
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven working files
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapperDownloader.java
+dependency-reduced-pom.xml
+
+# Logs & temp
+*.log
+hs_err_pid*
+replay_pid*
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+### IntelliJ IDEA / JetBrains ###
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+cmake-build-*/
+
+# IntelliJ crash / caches
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries/
+.idea/**/assetWizardSettings.xml
+.idea/**/deployment.xml
+.idea/**/webServers.xml
+.idea/**/modules.xml
+.idea/**/compiler.xml
+.idea/**/codeStyles/
+.idea/**/encodings.xml
+.idea/**/vcs.xml
+.idea/**/misc.xml
+.idea/**/inspectionProfiles/
+
+# JetBrains HTTP Client
+.httpclient/
+
+### Spring Boot ###
+# ignore application local config
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+.env
+
+# Embedded DB / runtime files
+*.db
+*.h2.db
+*.mv.db
+
+### Docker / Kubernetes ###
+# build outputs
+docker-compose.override.yml
+*.env.local
+*.bak
+*.pid
+
+# Kubernetes configs generated at runtime
+k8s/generated/
+*.crt
+*.key
+*.pem
+
+### OS / Editor ###
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode (optional, kalau kadang buka dari sana)
+.vscode/
+
+### GitHub Actions ###
+# temporary credentials or keys
+gha-creds-*.json
+tmp/
+**/key.json
+
+### Node / Frontend (if Angular/React UI attached) ###
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Misc ###
+*.orig
+*.rej
+*~
+*.swp
+*.swo
